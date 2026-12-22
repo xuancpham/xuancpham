@@ -13,6 +13,13 @@ TPC Physics is a pre-revenue deep-tech company in Winnipeg, Canada. We design sy
 | **I‑Ship** | A powered-lift aircraft platform |
 | **DBV‑MRT** | Dual Burner Venturi – Multi Regime Thruster, a propulsion concept for several speed ranges |
 
-**Status:** All seven are design concepts. Performance has not yet been independently validated.
+**Core technologies**
+
+| Technology | What it is |
+|---|---|
+| **Infinity Generator™** (Every gram contributes) | An electromagnetic generator concept that converts mechanical input into electricity |
+| **OCE** (Opposed Cylinder Engine) | A new internal combustion engine concept |
+
+**Status:** All flagships and core technologies are design concepts. Performance has not yet been independently validated.
 
 **Contact:** xuan.pham@tpcphysics.com | [tpcphysics.com](https://tpcphysics.com)
